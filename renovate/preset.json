@@ -151,6 +151,13 @@
         "/^github.com\/uptrace\/bun(/.*)?$/"
       ],
       "groupName": "github.com-uptrace-bun deps"
+    },
+    {
+      "matchFileNames": [
+        "chart/ci/*.yaml",
+        "chart/values.yaml"
+      ],
+      "pinDigests": false
     }
   ],
   "automergeType": "pr",
