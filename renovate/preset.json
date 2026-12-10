@@ -36,6 +36,16 @@
       "matchStrings": [
         "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)( versioning=(?<versioning>.*?))?\nENV .*?_VERSION=(?<currentValue>.*)"
       ]
+    },
+    {
+      "fileMatch": [
+        "^\\.github/workflows/aigate\\.ya?ml$"
+      ],
+      "matchStrings": [
+        "mise x uv@(?<currentValue>\\S+)"
+      ],
+      "datasourceTemplate": "github-releases",
+      "depNameTemplate": "astral-sh/uv"
     }
   ],
   "packageRules": [
