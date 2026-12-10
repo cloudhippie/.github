@@ -39,10 +39,10 @@
     },
     {
       "fileMatch": [
-        "^\\.github/workflows/aigate\\.ya?ml$"
+        "^mise-tasks/aigate$"
       ],
       "matchStrings": [
-        "mise x uv@(?<currentValue>\\S+)"
+        "uv=\"(?<currentValue>[^\"]+)\""
       ],
       "datasourceTemplate": "github-releases",
       "depNameTemplate": "astral-sh/uv"
